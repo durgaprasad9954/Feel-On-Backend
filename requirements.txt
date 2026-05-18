@@ -1,0 +1,6 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pandas==2.2.2
+python-multipart==0.0.9
+fuzzywuzzy==0.18.0
+# python-Levenshtein removed: no pre-built wheel for Python 3.14; fuzzywuzzy works without it
